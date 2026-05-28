@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.securerecordsapp.controller.RecordsController"
+      alignment="CENTER"
+      spacing="10"
+      prefWidth="700"
+      prefHeight="500">
+
+    <Label text="Records Management"/>
+
+    <TextField fx:id="nameField"
+               promptText="Enter Name"/>
+
+    <TextField fx:id="emailField"
+               promptText="Enter Email"/>
+
+    <HBox spacing="10" alignment="CENTER">
+
+        <Button text="Add Record"
+                onAction="#addRecord"/>
+
+        <Button text="Delete Selected"
+                onAction="#deleteRecord"/>
+
+        <Button text="Back"
+                onAction="#goBack"/>
+
+    </HBox>
+
+    <TableView fx:id="recordsTable"
+               prefWidth="500"
+               prefHeight="300">
+
+        <columns>
+
+            <TableColumn fx:id="idColumn"
+                         text="ID"
+                         prefWidth="100"/>
+
+            <TableColumn fx:id="nameColumn"
+                         text="Name"
+                         prefWidth="200"/>
+
+            <TableColumn fx:id="emailColumn"
+                         text="Email"
+                         prefWidth="200"/>
+
+        </columns>
+
+    </TableView>
+
+</VBox>
